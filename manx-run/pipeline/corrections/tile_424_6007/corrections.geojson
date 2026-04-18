@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "manx_run_corrections": {
+    "tile_id": "tile_424_5475",
+    "version": 1,
+    "description": "Hand-authored corrections for Douglas town centre. These override or augment OSM data."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "annotation:vehicle_spawn_01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-4.4812, 54.152, 0]
+      },
+      "properties": {
+        "op": "add",
+        "manx:type": "vehicle_spawn",
+        "heading_deg": 90,
+        "vehicle": "player_car"
+      }
+    }
+  ]
+}

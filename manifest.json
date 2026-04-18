@@ -1,0 +1,515 @@
+{
+  "generated_at": "2026-04-15T22:22:25.874463+00:00",
+  "description": "Sandbox environment manifest \u2014 documents pre-installed tools, packages, and templates",
+  "os": {
+    "name": "Ubuntu",
+    "version": "24.04",
+    "arch": "x86_64"
+  },
+  "languages": {
+    "python": {
+      "version": "3.12.3",
+      "executable": "/usr/bin/python3",
+      "package_managers": [
+        "uv",
+        "pip",
+        "pip3"
+      ],
+      "packages": [
+        {
+          "name": "aiohappyeyeballs",
+          "version": "2.6.1"
+        },
+        {
+          "name": "aiohttp",
+          "version": "3.13.5"
+        },
+        {
+          "name": "aiosignal",
+          "version": "1.4.0"
+        },
+        {
+          "name": "annotated-doc",
+          "version": "0.0.4"
+        },
+        {
+          "name": "annotated-types",
+          "version": "0.7.0"
+        },
+        {
+          "name": "anyio",
+          "version": "4.13.0"
+        },
+        {
+          "name": "asttokens",
+          "version": "3.0.1"
+        },
+        {
+          "name": "attrs",
+          "version": "26.1.0"
+        },
+        {
+          "name": "beautifulsoup4",
+          "version": "4.14.3"
+        },
+        {
+          "name": "blinker",
+          "version": "1.9.0"
+        },
+        {
+          "name": "certifi",
+          "version": "2026.2.25"
+        },
+        {
+          "name": "chardet",
+          "version": "7.4.3"
+        },
+        {
+          "name": "charset-normalizer",
+          "version": "3.4.7"
+        },
+        {
+          "name": "click",
+          "version": "8.3.2"
+        },
+        {
+          "name": "cryptography",
+          "version": "41.0.7"
+        },
+        {
+          "name": "dbus-python",
+          "version": "1.3.2"
+        },
+        {
+          "name": "decorator",
+          "version": "5.2.1"
+        },
+        {
+          "name": "distro",
+          "version": "1.9.0"
+        },
+        {
+          "name": "duckdb",
+          "version": "1.5.2"
+        },
+        {
+          "name": "et_xmlfile",
+          "version": "2.0.0"
+        },
+        {
+          "name": "executing",
+          "version": "2.2.1"
+        },
+        {
+          "name": "fastapi",
+          "version": "0.135.3"
+        },
+        {
+          "name": "Flask",
+          "version": "3.1.3"
+        },
+        {
+          "name": "frozenlist",
+          "version": "1.8.0"
+        },
+        {
+          "name": "greenlet",
+          "version": "3.4.0"
+        },
+        {
+          "name": "h11",
+          "version": "0.16.0"
+        },
+        {
+          "name": "httpcore",
+          "version": "1.0.9"
+        },
+        {
+          "name": "httplib2",
+          "version": "0.20.4"
+        },
+        {
+          "name": "httpx",
+          "version": "0.28.1"
+        },
+        {
+          "name": "idna",
+          "version": "3.11"
+        },
+        {
+          "name": "iniconfig",
+          "version": "2.3.0"
+        },
+        {
+          "name": "ipython",
+          "version": "9.12.0"
+        },
+        {
+          "name": "ipython_pygments_lexers",
+          "version": "1.1.1"
+        },
+        {
+          "name": "itsdangerous",
+          "version": "2.2.0"
+        },
+        {
+          "name": "jedi",
+          "version": "0.19.2"
+        },
+        {
+          "name": "Jinja2",
+          "version": "3.1.6"
+        },
+        {
+          "name": "launchpadlib",
+          "version": "1.11.0"
+        },
+        {
+          "name": "lazr.restfulclient",
+          "version": "0.14.6"
+        },
+        {
+          "name": "lazr.uri",
+          "version": "1.0.6"
+        },
+        {
+          "name": "lxml",
+          "version": "6.0.4"
+        },
+        {
+          "name": "Markdown",
+          "version": "3.10.2"
+        },
+        {
+          "name": "markdown-it-py",
+          "version": "4.0.0"
+        },
+        {
+          "name": "MarkupSafe",
+          "version": "3.0.3"
+        },
+        {
+          "name": "matplotlib-inline",
+          "version": "0.2.1"
+        },
+        {
+          "name": "mdurl",
+          "version": "0.1.2"
+        },
+        {
+          "name": "mpmath",
+          "version": "1.3.0"
+        },
+        {
+          "name": "multidict",
+          "version": "6.7.1"
+        },
+        {
+          "name": "numpy",
+          "version": "2.4.4"
+        },
+        {
+          "name": "oauthlib",
+          "version": "3.2.2"
+        },
+        {
+          "name": "openpyxl",
+          "version": "3.1.5"
+        },
+        {
+          "name": "orjson",
+          "version": "3.11.8"
+        },
+        {
+          "name": "packaging",
+          "version": "26.1"
+        },
+        {
+          "name": "pandas",
+          "version": "3.0.2"
+        },
+        {
+          "name": "parso",
+          "version": "0.8.6"
+        },
+        {
+          "name": "pexpect",
+          "version": "4.9.0"
+        },
+        {
+          "name": "pillow",
+          "version": "12.2.0"
+        },
+        {
+          "name": "pip",
+          "version": "24.0"
+        },
+        {
+          "name": "pluggy",
+          "version": "1.6.0"
+        },
+        {
+          "name": "prompt_toolkit",
+          "version": "3.0.52"
+        },
+        {
+          "name": "propcache",
+          "version": "0.4.1"
+        },
+        {
+          "name": "ptyprocess",
+          "version": "0.7.0"
+        },
+        {
+          "name": "pure_eval",
+          "version": "0.2.3"
+        },
+        {
+          "name": "pycairo",
+          "version": "1.29.0"
+        },
+        {
+          "name": "pydantic",
+          "version": "2.13.1"
+        },
+        {
+          "name": "pydantic_core",
+          "version": "2.46.1"
+        },
+        {
+          "name": "pyflakes",
+          "version": "3.4.0"
+        },
+        {
+          "name": "Pygments",
+          "version": "2.20.0"
+        },
+        {
+          "name": "PyGObject",
+          "version": "3.48.2"
+        },
+        {
+          "name": "PyJWT",
+          "version": "2.7.0"
+        },
+        {
+          "name": "pyparsing",
+          "version": "3.1.1"
+        },
+        {
+          "name": "pypdf",
+          "version": "6.10.2"
+        },
+        {
+          "name": "pytest",
+          "version": "9.0.3"
+        },
+        {
+          "name": "python-apt",
+          "version": "2.7.7+ubuntu5.2"
+        },
+        {
+          "name": "python-dateutil",
+          "version": "2.9.0.post0"
+        },
+        {
+          "name": "python-docx",
+          "version": "1.2.0"
+        },
+        {
+          "name": "python-dotenv",
+          "version": "1.2.2"
+        },
+        {
+          "name": "python-pptx",
+          "version": "1.0.2"
+        },
+        {
+          "name": "PyYAML",
+          "version": "6.0.3"
+        },
+        {
+          "name": "RapidFuzz",
+          "version": "3.14.5"
+        },
+        {
+          "name": "reportlab",
+          "version": "4.4.10"
+        },
+        {
+          "name": "requests",
+          "version": "2.33.1"
+        },
+        {
+          "name": "rich",
+          "version": "15.0.0"
+        },
+        {
+          "name": "setuptools",
+          "version": "68.1.2"
+        },
+        {
+          "name": "six",
+          "version": "1.17.0"
+        },
+        {
+          "name": "soupsieve",
+          "version": "2.8.3"
+        },
+        {
+          "name": "SQLAlchemy",
+          "version": "2.0.49"
+        },
+        {
+          "name": "stack-data",
+          "version": "0.6.3"
+        },
+        {
+          "name": "starlette",
+          "version": "1.0.0"
+        },
+        {
+          "name": "sympy",
+          "version": "1.14.0"
+        },
+        {
+          "name": "traitlets",
+          "version": "5.14.3"
+        },
+        {
+          "name": "tree-sitter",
+          "version": "0.25.2"
+        },
+        {
+          "name": "tree-sitter-languages",
+          "version": "1.10.2"
+        },
+        {
+          "name": "typing_extensions",
+          "version": "4.15.0"
+        },
+        {
+          "name": "typing-inspection",
+          "version": "0.4.2"
+        },
+        {
+          "name": "urllib3",
+          "version": "2.6.3"
+        },
+        {
+          "name": "uv",
+          "version": "0.11.7"
+        },
+        {
+          "name": "uvicorn",
+          "version": "0.44.0"
+        },
+        {
+          "name": "wadllib",
+          "version": "1.3.6"
+        },
+        {
+          "name": "wcwidth",
+          "version": "0.6.0"
+        },
+        {
+          "name": "Werkzeug",
+          "version": "3.1.8"
+        },
+        {
+          "name": "wheel",
+          "version": "0.42.0"
+        },
+        {
+          "name": "xlsxwriter",
+          "version": "3.2.9"
+        },
+        {
+          "name": "yarl",
+          "version": "1.23.0"
+        }
+      ],
+      "package_count": 103
+    },
+    "node": {
+      "available": true,
+      "version": "20.20.2",
+      "bun_version": "1.3.12",
+      "package_managers": [
+        "bun",
+        "npm",
+        "npx"
+      ],
+      "global_packages": [
+        {
+          "name": "corepack",
+          "version": "0.34.6"
+        },
+        {
+          "name": "npm",
+          "version": "10.8.2"
+        }
+      ],
+      "global_package_count": 2
+    }
+  },
+  "system_tools": [
+    "bc",
+    "convert",
+    "curl",
+    "dig",
+    "file",
+    "g++",
+    "gcc",
+    "git",
+    "htop",
+    "jq",
+    "less",
+    "lsof",
+    "make",
+    "nano",
+    "netcat",
+    "ping",
+    "psql",
+    "redis-cli",
+    "rsync",
+    "scp",
+    "screen",
+    "sqlite3",
+    "ssh",
+    "tmux",
+    "tree",
+    "unzip",
+    "vim",
+    "wget",
+    "zip"
+  ],
+  "templates": [
+    {
+      "name": "canvas-fonts",
+      "path": "/app/templates/canvas-fonts",
+      "has_dependencies": false
+    },
+    {
+      "name": "nextjs-shadcn",
+      "path": "/app/templates/nextjs-shadcn",
+      "has_dependencies": true
+    },
+    {
+      "name": "react-tailwind-python",
+      "path": "/app/templates/react-tailwind-python",
+      "has_dependencies": false
+    },
+    {
+      "name": "react-vite-shadcn",
+      "path": "/app/templates/react-vite-shadcn",
+      "has_dependencies": true
+    }
+  ],
+  "skills": [],
+  "notes": {
+    "apt_assume_yes": "apt is configured with assume-yes \u2014 no need for -y flag",
+    "file_watchers": "File watchers use polling mode (CHOKIDAR_USEPOLLING=true) for high-density environments",
+    "code_server": "VS Code (code-server) is running on the CODE_SERVER_PORT"
+  }
+}

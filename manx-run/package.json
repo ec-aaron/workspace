@@ -1,0 +1,18 @@
+{
+  "name": "manx-run",
+  "private": true,
+  "workspaces": [
+    "client",
+    "tests"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=client",
+    "build": "npm run build --workspace=client",
+    "preview": "npm run preview --workspace=client",
+    "test:e2e": "npm test --workspace=tests",
+    "pipeline": "python -m manx_pipeline"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
